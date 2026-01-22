@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>370</width>
+    <height>246</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QFrame" name="frame">
+     <property name="styleSheet">
+      <string notr="true">background-color: #F7F7F5;
+border-radius: 12px;
+</string>
+     </property>
+     <property name="frameShape">
+      <enum>QFrame::StyledPanel</enum>
+     </property>
+     <property name="frameShadow">
+      <enum>QFrame::Raised</enum>
+     </property>
+     <widget class="QLabel" name="label">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>10</y>
+        <width>351</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>3</pointsize>
+       </font>
+      </property>
+      <property name="text">
+       <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:12pt; font-weight:600;&quot;&gt;KELOLA RINGTONE&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="comboBox">
+      <property name="geometry">
+       <rect>
+        <x>100</x>
+        <y>80</y>
+        <width>151</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <family>Poppins SemiBold</family>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QComboBox {
+    background-color: #2e3440;
+    border: 2px solid #4c566a;
+    border-radius: 8px;
+    padding: 6px 10px;
+    color: #eceff4;
+}
+
+QComboBox::drop-down {
+    border-left: 1px solid #4c566a;
+    width: 25px;
+    background-color: #3b4252;
+}
+
+QComboBox::down-arrow {
+    image: url(:/qt-project.org/styles/commonstyle/images/arrowdown.png);
+}
+
+QComboBox QAbstractItemView {
+    background-color: #3b4252;
+    border: 1px solid #4c566a;
+    color: #eceff4;
+    selection-background-color: #5e81ac;
+}
+</string>
+      </property>
+      <item>
+       <property name="text">
+        <string>Kiwi</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Kiw</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Cicat cuit</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QLabel" name="label_2">
+      <property name="geometry">
+       <rect>
+        <x>100</x>
+        <y>60</y>
+        <width>151</width>
+        <height>16</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <family>Poppins SemiBold</family>
+        <pointsize>10</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QComboBox {
+    background-color: #2e3440;
+    border: 2px solid #4c566a;
+    border-radius: 8px;
+    padding: 6px 10px;
+    color: #eceff4;
+}
+
+QComboBox::drop-down {
+    border-left: 1px solid #4c566a;
+    width: 25px;
+    background-color: #3b4252;
+}
+
+QComboBox::down-arrow {
+    image: url(:/qt-project.org/styles/commonstyle/images/arrowdown.png);
+}
+
+QComboBox QAbstractItemView {
+    background-color: #3b4252;
+    border: 1px solid #4c566a;
+    color: #eceff4;
+    selection-background-color: #5e81ac;
+}
+</string>
+      </property>
+      <property name="text">
+       <string>RINGTONE</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QWidget" name="">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>150</y>
+        <width>321</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <layout class="QHBoxLayout" name="horizontalLayout">
+       <item>
+        <widget class="QPushButton" name="pushButton">
+         <property name="font">
+          <font>
+           <family>Poppins SemiBold</family>
+           <pointsize>-1</pointsize>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background-color: #2e3440;
+    color: #eceff4;
+    border: 2px solid #4c566a;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-size: 14px;
+}
+
+QPushButton:hover {
+    background-color: #5e6d7a;
+    border: 2px solid #81a1c1;
+}
+
+QPushButton:pressed {
+    background-color: #3b4252;
+    border: 2px solid #5e81ac;
+}
+
+QPushButton:disabled {
+    background-color: #3b4252;
+    color: #7b818c;
+    border: 2px solid #3b4252;
+}
+</string>
+         </property>
+         <property name="text">
+          <string>Tambah</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="pushButton_2">
+         <property name="font">
+          <font>
+           <family>Poppins SemiBold</family>
+           <pointsize>-1</pointsize>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background-color: #2e3440;
+    color: #eceff4;
+    border: 2px solid #4c566a;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-size: 14px;
+}
+
+QPushButton:hover {
+    background-color: #5e6d7a;
+    border: 2px solid #81a1c1;
+}
+
+QPushButton:pressed {
+    background-color: #3b4252;
+    border: 2px solid #5e81ac;
+}
+
+QPushButton:disabled {
+    background-color: #3b4252;
+    color: #7b818c;
+    border: 2px solid #3b4252;
+}
+</string>
+         </property>
+         <property name="text">
+          <string>Hapus</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="pushButton_3">
+         <property name="font">
+          <font>
+           <family>Poppins SemiBold</family>
+           <pointsize>-1</pointsize>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background-color: #2e3440;
+    color: #eceff4;
+    border: 2px solid #4c566a;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-size: 14px;
+}
+
+QPushButton:hover {
+    background-color: #5e6d7a;
+    border: 2px solid #81a1c1;
+}
+
+QPushButton:pressed {
+    background-color: #3b4252;
+    border: 2px solid #5e81ac;
+}
+
+QPushButton:disabled {
+    background-color: #3b4252;
+    color: #7b818c;
+    border: 2px solid #3b4252;
+}
+</string>
+         </property>
+         <property name="text">
+          <string>Preview Suara</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
